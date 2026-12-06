@@ -1,0 +1,2 @@
+# nscc
+infografía
